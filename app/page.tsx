@@ -67,3 +67,4 @@ export default function Home() {
     </div>
   );
 }
+// LogiGo staging deployment test
